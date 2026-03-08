@@ -244,6 +244,10 @@ img {
   padding: 5rem 0;
 }
 
+.projects .section-title {
+  color: #dc2626;
+}
+
 .section-title {
   font-size: clamp(1.75rem, 4vw, 2.25rem);
   font-weight: 600;
@@ -279,7 +283,10 @@ img {
 .card-image {
   height: 180px;
   background: linear-gradient(135deg, var(--accent, var(--color-accent)) 0%, transparent 70%);
-  opacity: 0.9;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.95;
 }
 
 .card-body {
@@ -319,7 +326,31 @@ img {
 /* ===== Contact ===== */
 .contact {
   padding: 5rem 0;
-  background: var(--color-surface);
+  background: #f4f4f5;
+}
+
+.contact .section-title {
+  color: #2563eb;
+}
+
+.contact .section-desc {
+  color: #52525b;
+}
+
+.contact .form-group label {
+  color: #18181b;
+}
+
+.contact .form-group input,
+.contact .form-group textarea {
+  background: #fff;
+  border-color: #d4d4d8;
+  color: #18181b;
+}
+
+.contact .form-group input::placeholder,
+.contact .form-group textarea::placeholder {
+  color: #71717a;
 }
 
 .contact-form {
